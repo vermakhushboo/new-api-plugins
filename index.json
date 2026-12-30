@@ -2467,6 +2467,58 @@
       ]
     },
     {
+      "key": "exa",
+      "name": "Exa",
+      "icon": "Exa.Color",
+      "website": "https://exa.ai",
+      "description": {
+        "en": "Exa web search and page reading for Codex and DeepSeek search clients",
+        "zh": "Exa 网页搜索与页面读取，支持 Codex 和 DeepSeek 搜索接口"
+      },
+      "routes": [],
+      "usageSchema": null,
+      "usageExamples": null,
+      "usageProfiles": null,
+      "models": [
+        "deepseek-search",
+        "deepseek-fetch"
+      ],
+      "task": false,
+      "provider": true,
+      "transform": false,
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "plugins/tasks/exa/1.0.0/plugin.js",
+          "sha256": "9e7264cef11742796cd7e6ccc508ba5d642d9320022f7fe682e77088bd612359",
+          "minApiVersion": 1,
+          "kind": "task",
+          "baseUrl": "https://api.exa.ai",
+          "readme": {
+            "path": "plugins/tasks/exa/README.md",
+            "sha256": "4dafdae64a7fd6fae6db9fa8ad7348ea71656268616278466772dbe6debc96f4",
+            "translations": {
+              "zh-CN": {
+                "path": "plugins/tasks/exa/README.zh-CN.md",
+                "sha256": "69ce79ca98021cf34cff527a92e8d51628a887345adaef3e3a6b18ce5e4224a7"
+              }
+            }
+          },
+          "changelog": {
+            "path": "plugins/tasks/exa/1.0.0/CHANGELOG.md",
+            "sha256": "553ba7711b015fe79d1781cbe6cf451e5be636e9ce355049d9ef79c17c7d4cd2",
+            "translations": {
+              "zh-CN": {
+                "path": "plugins/tasks/exa/1.0.0/CHANGELOG.zh-CN.md",
+                "sha256": "62d6218b1169276b17ad47cc1b7cb5616413e962bc53a86d7093202022ef0830"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
       "key": "google",
       "name": "Google Veo (Gemini API)",
       "icon": "Gemini.Color",
